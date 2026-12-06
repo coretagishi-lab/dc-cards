@@ -13,6 +13,7 @@
 
   // JP / EN (same rule as site.js)
   function dcLang() {
+    if (window.DC_JA_ONLY) return 'ja';   // 自前の販売サイトでは英語版をいったん非表示（shop-config.js）
     try {
       var q = /[?&]lang=(en|ja)(&|$)/.exec(location.search);
       if (q) return q[1];

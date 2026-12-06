@@ -1,6 +1,9 @@
 /*! Driver's Collection — 販売サイトの設定（ここだけ書き換えればリンクが変わります）
  * Stripe の決済リンクは Stripe ダッシュボードで作ったもの（2026-11-19 作成）。差し替えるときは URL だけ書き換える。
  */
+// 英語版はいったん非表示（2026-12-07）。戻すときはこの1行を消す（英語の文章は各ファイルに残してある）
+window.DC_JA_ONLY = true;
+
 window.DC_SHOP = {
   // 決済リンク（Stripe Payment Links）
   stripe: {
