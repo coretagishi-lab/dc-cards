@@ -11,6 +11,7 @@
 
   // JP / EN (same rule as site.js)
   function dcLang() {
+    if (window.DC_JA_ONLY) return 'ja';   // 自前の販売サイトでは英語版をいったん非表示（shop-config.js）
     try {
       var q = /[?&]lang=(en|ja)(&|$)/.exec(location.search);
       if (q) return q[1];
@@ -346,7 +347,8 @@
     var report = document.getElementById('reportBtn');
     if (report) main.appendChild(report);
 
-    if (key && purchase) designPicker(purchase);   // フルでも過去デザインをもとに作れる（任意）
+    // 自前の販売サイトでは、既存デザインから選ぶ一覧は出さない（2026-12-07 フルオーダーのみ）。BASE上は従来どおり
+    if (key && purchase && !document.body.hasAttribute('data-no-picker')) designPicker(purchase);
     if (EN && purchase) { enForm(purchase); setTimeout(function () { enForm(purchase); }, 1500); }
 
     if (key && purchase) {

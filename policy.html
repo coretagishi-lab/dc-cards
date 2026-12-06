@@ -26,6 +26,7 @@
     l = q ? q[1] : (s === 'en' || s === 'ja') ? s : c ? c[1] : (/^ja\b/i.test(navigator.language || 'ja') ? 'ja' : 'en');
     if (q) localStorage.setItem('dc_lang', l);
   } catch (e) {}
+  l = 'ja';   // 英語版はいったん非表示（2026-12-07）。戻すときはこの行を消す
   document.documentElement.setAttribute('data-lang', l);
   document.documentElement.lang = l;
 })();
@@ -34,7 +35,9 @@
 <body>
 <header class="bar"><div class="wrap"><a class="logo" href="./">Driver's Collection</a></div></header>
 <main class="wrap doc">
+  <!-- 英語版はいったん非表示（2026-12-07）。戻すときは下の行と、head の言語判定の「l = 'ja'」固定を戻す
   <div class="lang"><a href="?lang=ja" data-set="ja">日本語</a><a href="?lang=en" data-set="en">English</a></div>
+  -->
 
   <!-- ===================== 日本語 ===================== -->
   <article data-l="ja">

@@ -34,6 +34,7 @@
     return location.pathname + (search === '?' ? '' : search) + location.hash;
   }
   function dcLang() {
+    if (window.DC_JA_ONLY) return 'ja';   // 自前の販売サイトでは英語版をいったん非表示（shop-config.js）
     var q = /[?&]lang=(en|ja)(&|$)/.exec(location.search);
     if (q) {
       if (store(q[1])) { try { history.replaceState(history.state, '', urlWithoutLang()); } catch (_) {} }
@@ -145,6 +146,7 @@
     sw.setAttribute('data-on', LANG);
     sw.setAttribute('role', 'group');
     sw.setAttribute('aria-label', 'Language');
+    if (window.DC_JA_ONLY) sw.style.display = 'none';   // 英語版はいったん非表示（戻すときは shop-config.js の DC_JA_ONLY を消す）
     sw.innerHTML = '<a href="#" role="button" data-l="ja" lang="ja" aria-pressed="' + (LANG === 'ja') + '">JP</a>' +
       '<a href="#" role="button" data-l="en" lang="en" aria-pressed="' + (LANG === 'en') + '">EN</a>';
     sw.addEventListener('click', function (e) {

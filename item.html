@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="item.css">
 </head>
 <!-- BASEの商品ページと同じ作り（body#shopDetailPage）。見た目は item.css / item.js がBASE上と同じように整える -->
-<body id="shopDetailPage" data-home="./">
+<body id="shopDetailPage" data-home="./" data-no-picker>
 <div id="mainContent">
   <header><h1 class="itemTitle">フルオーダー</h1></header>
 
@@ -46,13 +46,13 @@
           </select>
         </div>
       </div>
-      <label class="dcAgree"><input type="checkbox" id="dcAgree"> <span data-agree-ja><a href="policy.html" target="_blank" rel="noopener">購入ポリシー</a>（オーダーメイド品のため、返品・キャンセルはお受けできません）に同意します</span><span data-agree-en hidden>I agree to the <a href="policy.html?lang=en" target="_blank" rel="noopener">Purchase Policy</a> (made to order, so no returns or cancellations).</span></label>
+      <label class="dcAgree"><input type="checkbox" id="dcAgree"> <span data-agree-ja><a href="policy.html" target="_blank" rel="noopener">購入ポリシー</a>（オーダーメイド品のため、返品・キャンセルはお受けできません）に同意します</span><!-- 英語版はいったん非表示（2026-12-07）：<span data-agree-en hidden>I agree to the <a href="policy.html?lang=en" target="_blank" rel="noopener">Purchase Policy</a> (made to order, so no returns or cancellations).</span> --></label>
       <div class="purchaseButton"><a class="purchaseButton__btn purchaseButton__btn--disabled" aria-disabled="true" id="dcBuy" href="https://buy.stripe.com/5kQ28s4BH2II9pb1br1VK00">カードで購入する</a></div>
       <p class="dcAfterBuy">デザインはご購入後に一緒に決めていきます。<br>決済後は Instagram の DM（@drivers_collection_）へご連絡ください。<br>お支払い方法：<span data-paymethods>クレジットカード</span>（決済は Stripe）</p>
     </form>
   </div>
 
-  <div class="itemDescription"><p>あなたの愛車を、世界にたった一つのトレカアートに。<br>既存のデザインから選ぶのではなく、あなたの愛車のためだけに一枚をゼロからデザインします。<br>過去のデザイン（ギャラリーの No.01〜）をもとに作ることもできます。<br>イメージがあればできる限り寄せて制作します。特になければ、すべてお任せいただくこともできます。<br>すべて職人の手作業で仕上げます。<br><br>＜ご購入後の流れ＞<br>Instagram の DM（@drivers_collection_）で、愛車の写真とご要望をお聞きします。色や雰囲気のイメージをお聞かせください。<br><br>＜デザインについて＞<br>金のフレームは Driver's Collection 共通の仕様のため、変更できません。書体はご相談いただけます。<br>第三者の商標や著作権に関わるデザイン（既存の作品・アニメのキャラクターなど）はお受けできません。使用の許諾を得た素材（痛車のデザインなど）は対応できます。ご希望のデザインがある場合は、先に DM でご相談ください。<br><br>＜お車の写真について＞<br>ナンバープレートの消去、窓への映り込みの消去、画質の補正などはこちらで対応します。人物が写っていても制作できますので、お手持ちの写真をそのままお送りください。<br><br>＜証明タグについて＞<br>カード上部の証明タグはゴールド仕様です。<br><br>＜ケースについて＞<br>グレーディングカード用の専用ケースに封入してお届けします。カードは取り出せるので、スマホケースに入れるなどお好きな形で楽しめます。<br><br>＜梱包について＞<br>Driver's Collection 専用の化粧箱でお届けします。特別な贈り物にもどうぞ。<br><br>＜納期について＞<br>約1ヶ月（デザイン確定まで約10日・制作に約2週間・発送準備に1〜3日）。<br>完成したデザインは制作前にご確認いただけ、修正もできます。発送時は DM でお知らせします。お急ぎの場合はご相談ください。<br><br>＜送料・配送方法について＞<br>日本国内は全国一律 送料無料です。配送方法はディスプレイの有無で変わります。<br>・カードのみ：レターパック（カードとハードケースがレターパックに入るサイズのため）<br>・ディスプレイ付き：ヤマト宅急便 80サイズ（額縁はSMサイズ 227×158mm）<br>いま選んでいる内容の配送方法：<span data-ship>レターパック</span><br><br>海外への送料はお届け先の国によって異なります。ご希望の場合はご購入前に Instagram の DM でご相談ください（送料をお見積もりします）。<br>このページのカード決済は、日本国内のお届け先のみです。<br><br>＜ディスプレイをご希望の方へ(+¥10,000)＞<br>カードをより特別に飾れる、ライトアップ機能付きの壁掛けディスプレイもご用意しています。上の「ディスプレイ」で選ぶと、ディスプレイ付き（¥60,000）でご購入いただけます。</p></div>
+  <div class="itemDescription"><p>あなたの愛車を、世界にたった一つのトレカアートに。<br>既存のデザインから選ぶのではなく、あなたの愛車のためだけに一枚をゼロからデザインします。<br>イメージがあればできる限り寄せて制作します。特になければ、すべてお任せいただくこともできます。<br>すべて職人の手作業で仕上げます。<br><br>＜ご購入後の流れ＞<br>Instagram の DM（@drivers_collection_）で、愛車の写真とご要望をお聞きします。色や雰囲気のイメージをお聞かせください。<br><br>＜デザインについて＞<br>金のフレームは Driver's Collection 共通の仕様のため、変更できません。書体はご相談いただけます。<br>第三者の商標や著作権に関わるデザイン（既存の作品・アニメのキャラクターなど）はお受けできません。使用の許諾を得た素材（痛車のデザインなど）は対応できます。ご希望のデザインがある場合は、先に DM でご相談ください。<br><br>＜お車の写真について＞<br>ナンバープレートの消去、窓への映り込みの消去、画質の補正などはこちらで対応します。人物が写っていても制作できますので、お手持ちの写真をそのままお送りください。<br><br>＜証明タグについて＞<br>カード上部の証明タグはゴールド仕様です。<br><br>＜ケースについて＞<br>グレーディングカード用の専用ケースに封入してお届けします。カードは取り出せるので、スマホケースに入れるなどお好きな形で楽しめます。<br><br>＜梱包について＞<br>Driver's Collection 専用の化粧箱でお届けします。特別な贈り物にもどうぞ。<br><br>＜納期について＞<br>約1ヶ月（デザイン確定まで約10日・制作に約2週間・発送準備に1〜3日）。<br>完成したデザインは制作前にご確認いただけ、修正もできます。発送時は DM でお知らせします。お急ぎの場合はご相談ください。<br><br>＜送料・配送方法について＞<br>日本国内は全国一律 送料無料です。配送方法はディスプレイの有無で変わります。<br>・カードのみ：レターパック（カードとハードケースがレターパックに入るサイズのため）<br>・ディスプレイ付き：ヤマト宅急便 80サイズ（額縁はSMサイズ 227×158mm）<br>いま選んでいる内容の配送方法：<span data-ship>レターパック</span><br><br>海外への送料はお届け先の国によって異なります。ご希望の場合はご購入前に Instagram の DM でご相談ください（送料をお見積もりします）。<br>このページのカード決済は、日本国内のお届け先のみです。<br><br>＜ディスプレイをご希望の方へ(+¥10,000)＞<br>カードをより特別に飾れる、ライトアップ機能付きの壁掛けディスプレイもご用意しています。上の「ディスプレイ」で選ぶと、ディスプレイ付き（¥60,000）でご購入いただけます。</p></div>
 </div>
 
 <footer id="mainFooter">
@@ -89,6 +89,7 @@
   // 支払い方法の表記（shop-config.js）
   var P = C.payMethods || [];
   if (P.length) document.querySelectorAll('[data-paymethods]').forEach(function (e) { e.textContent = P.map(function (m) { return m.ja; }).join('・'); });
+  /* 英語版はいったん非表示（2026-12-07）。戻すときはこのコメントを外し、上の data-agree-en も戻す
   // 英語表示のとき（サイト共通の言語の決まり）
   var en = false;
   try { var q = /[?&]lang=(en|ja)(&|$)/.exec(location.search), s = localStorage.getItem('dc_lang'), c = /(?:^|;\s*)dc_lang=(en|ja)/.exec(document.cookie || ''); en = (q ? q[1] : (s === 'en' || s === 'ja') ? s : c ? c[1] : (/^ja\b/i.test(navigator.language || 'ja') ? 'ja' : 'en')) === 'en'; } catch (_) {}
@@ -97,6 +98,7 @@
     buy.textContent = 'Buy with card';
     document.querySelector('.dcAfterBuy').innerHTML = 'We decide the design together after your purchase.<br>After paying, please message us on Instagram (@drivers_collection_).<br>Payment: ' + (P.length ? P.map(function (m) { return m.en; }).join(', ') : 'credit card') + ' (by Stripe)';
   }
+  */
 })();
 </script>
 <script src="item.js" defer></script>
